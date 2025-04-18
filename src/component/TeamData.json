@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Subiksha Thiya",
+    "photo": "/execs/subiksha.jpg",
+    "role": "President",
+    "link": {
+      "email": "president@codenetwork.co"
+    }
+  },
+  {
+    "name": "Corey McCormick",
+    "photo": "/execs/corey.jfif",
+    "role": "Projects Coordinator",
+    "description": "",
+    "link": {
+      "github": "https://github.com/McCorsa/",
+      "linkedin": "https://www.linkedin.com/in/corey-mccormick/"
+    }
+  },
+  {
+    "name": "Liam D'Souza",
+    "photo": "/execs/liam.jpeg",
+    "role": "General Executive",
+    "link": {
+      "github": "https://github.com/liiam-dsouza",
+      "linkedin": "https://www.linkedin.com/in/liam-d%E2%80%99souza-559a3a235/"
+    }
+  }
+]
